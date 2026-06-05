@@ -1,0 +1,23 @@
+{
+  "name": "opencode-seo",
+  "version": "2.0.0",
+  "description": "Comprehensive SEO analysis plugin for opencode — full site audits, technical SEO, content quality (E-E-A-T), schema markup, AI Overviews/GEO, local SEO, backlinks, semantic clustering, and more.",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "plugin",
+    "seo",
+    "technical-seo",
+    "content-quality",
+    "schema",
+    "geo",
+    "local-seo",
+    "backlinks",
+    "ecommerce-seo"
+  ],
+  "author": "JellyDai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AgriciDaniel/claude-seo.git"
+  }
+}
